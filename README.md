@@ -2,8 +2,6 @@
 
 Power BI analysis of 1,000 shopping mall transactions to understand how gender, age group, product category, and payment method shape customer purchases.
 
-![Customer Data Analysis Dashboard](Customer_Data_Dashboard.png)
-
 ## Project Overview
 
 This project studies customer shopping behavior using transaction records from Istanbul shopping malls. It compares purchases across gender and age groups, looks at product categories and payment methods, and presents the results in an interactive Power BI dashboard, a written report, and a presentation.
@@ -60,10 +58,14 @@ These are descriptive results from the supplied dataset. They do not show why cu
 2. Use the slicers to filter by age group, category, payment method, mall, or gender.
 3. Or open the PDF, report, and presentation directly.
 
+## Dashboard 
+<img width="2665" height="1528" alt="Customer_Data_Dashboard" src="https://github.com/user-attachments/assets/1c6ee84d-aede-4751-b3b0-e50ac4f47c50" />
+
+
 ## Author
 
 **Chokkaraju Naresh Raju**
 Aspiring Data Analyst | SQL, Excel, Python, Power BI, Tableau
 
 - GitHub: [naresh-chokkaraju](https://github.com/naresh-chokkaraju)
-- LinkedIn: [add your profile link here]
+- LinkedIn: 
